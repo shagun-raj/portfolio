@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shagun Rajput — Frontend Developer</title>
+<meta name="description" content="Premium personal portfolio of Shagun Rajput, Frontend Developer." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-orbs">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">Shagun<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-hire">Hire Me</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-left reveal">
+      <p class="hello">Hi, I'm</p>
+      <h1 class="name">Shagun <span class="grad">Rajput</span></h1>
+      <h2 class="role">Frontend Developer</h2>
+      <p class="lead">I create beautiful, responsive and user-friendly websites that bring ideas to life with clean code and pixel-perfect design.</p>
+      <div class="cta-row">
+        <a href="#" class="btn btn-primary glow"><i class="fa-solid fa-download"></i> Download Resume</a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-right reveal">
+      <div class="profile-wrap">
+        <div class="glow-ring"></div>
+        <img src="https://placehold.co/600x600/0f1535/8B5CF6?text=Profile" alt="Shagun Rajput" class="profile" />
+        <div class="badge badge-html"><i class="fa-brands fa-html5"></i></div>
+        <div class="badge badge-css"><i class="fa-brands fa-css3-alt"></i></div>
+        <div class="badge badge-js"><i class="fa-brands fa-js"></i></div>
+        <div class="badge badge-react"><i class="fa-brands fa-react"></i></div>
+        <div class="badge badge-code"><i class="fa-solid fa-code"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-img reveal">
+      <img src="https://placehold.co/600x700/0f1535/EC4899?text=About+Me" alt="About Shagun" />
+      <div class="exp-card">
+        <h3>2+</h3>
+        <p>Years<br/>Experience</p>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="kicker">About Me</span>
+      <h2 class="section-title">Who am I?</h2>
+      <p>I'm a passionate Frontend Developer with expertise in building modern and responsive web applications. I love turning complex problems into simple, beautiful and intuitive designs.</p>
+      <p class="muted">When I'm not coding, I love reading books and exploring new technologies that push the web forward.</p>
+      <div class="stats">
+        <div class="stat glass"><h3>20<span>+</span></h3><p>Projects</p></div>
+        <div class="stat glass"><h3>2<span>+</span></h3><p>Years Learning</p></div>
+        <div class="stat glass"><h3>10<span>+</span></h3><p>Technologies</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker center">My Skills</span>
+      <h2 class="section-title center">Technologies I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-brands fa-html5" style="color:#E34F26"></i><span>HTML</span><b>90%</b></div><div class="bar"><span style="--w:90%"></span></div></div>
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-brands fa-css3-alt" style="color:#1572B6"></i><span>CSS</span><b>85%</b></div><div class="bar"><span style="--w:85%"></span></div></div>
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-brands fa-js" style="color:#F7DF1E"></i><span>JavaScript</span><b>80%</b></div><div class="bar"><span style="--w:80%"></span></div></div>
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-brands fa-react" style="color:#61DAFB"></i><span>React</span><b>75%</b></div><div class="bar"><span style="--w:75%"></span></div></div>
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-solid fa-wind" style="color:#38BDF8"></i><span>Tailwind CSS</span><b>85%</b></div><div class="bar"><span style="--w:85%"></span></div></div>
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-brands fa-git-alt" style="color:#F05032"></i><span>Git</span><b>80%</b></div><div class="bar"><span style="--w:80%"></span></div></div>
+      <div class="skill glass reveal"><div class="skill-head"><i class="fa-solid fa-code" style="color:#8B5CF6"></i><span>VS Code</span><b>90%</b></div><div class="bar"><span style="--w:90%"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker center">My Projects</span>
+      <h2 class="section-title center">Some of my recent work</h2>
+    </div>
+    <div class="projects-grid">
+      <article class="project glass reveal">
+        <div class="thumb thumb-1"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio built using HTML, CSS &amp; JS.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="actions"><a href="#" class="btn btn-primary sm">Live Demo</a><a href="#" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+      <article class="project glass reveal">
+        <div class="thumb thumb-2"><i class="fa-solid fa-cloud-sun"></i></div>
+        <h3>Weather App</h3>
+        <p>Weather application using API and JavaScript.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>API</span></div>
+        <div class="actions"><a href="#" class="btn btn-primary sm">Live Demo</a><a href="#" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+      <article class="project glass reveal">
+        <div class="thumb thumb-3"><i class="fa-solid fa-weight-scale"></i></div>
+        <h3>BMI Calculator</h3>
+        <p>Calculate BMI with a clean responsive interface.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="actions"><a href="#" class="btn btn-primary sm">Live Demo</a><a href="#" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+      <article class="project glass reveal">
+        <div class="thumb thumb-4"><i class="fa-solid fa-dice"></i></div>
+        <h3>Number Guessing Game</h3>
+        <p>Fun interactive game built with vanilla JS.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="actions"><a href="#" class="btn btn-primary sm">Live Demo</a><a href="#" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+      <article class="project glass reveal">
+        <div class="thumb thumb-5"><i class="fa-solid fa-list-check"></i></div>
+        <h3>To-Do App</h3>
+        <p>Task management app with local storage.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="actions"><a href="#" class="btn btn-primary sm">Live Demo</a><a href="#" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+      <article class="project glass reveal">
+        <div class="thumb thumb-6"><i class="fa-solid fa-clock"></i></div>
+        <h3>Digital Clock</h3>
+        <p>Real-time digital clock with smooth animations.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="actions"><a href="#" class="btn btn-primary sm">Live Demo</a><a href="#" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section class="section" id="resume">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker center">My Resume</span>
+      <h2 class="section-title center">Education &amp; Experience</h2>
+    </div>
+    <div class="resume-grid">
+      <div class="resume-col reveal">
+        <h3 class="col-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+        <div class="timeline">
+          <div class="t-item glass">
+            <span class="year">2020 – 2024</span>
+            <h4>B.Tech in Computer Science</h4>
+            <p>ABC University</p>
+          </div>
+          <div class="t-item glass">
+            <span class="year">2018 – 2020</span>
+            <h4>Senior Secondary</h4>
+            <p>XYZ School</p>
+          </div>
+        </div>
+      </div>
+      <div class="resume-col reveal">
+        <h3 class="col-title"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+        <div class="timeline">
+          <div class="t-item glass">
+            <span class="year">2023 – 2024</span>
+            <h4>Frontend Developer Intern</h4>
+            <p>XYZ Company</p>
+          </div>
+          <div class="t-item glass">
+            <span class="year">2022 – 2023</span>
+            <h4>Freelance Web Developer</h4>
+            <p>Self employed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="center" style="margin-top:40px"><a href="#" class="btn btn-primary glow"><i class="fa-solid fa-download"></i> Download Resume</a></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker center">Contact Me</span>
+      <h2 class="section-title center">Let's work together</h2>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form glass reveal" id="contactForm">
+        <div class="field"><input type="text" required placeholder="Your Name" /></div>
+        <div class="field"><input type="email" required placeholder="Your Email" /></div>
+        <div class="field"><textarea required placeholder="Your Message" rows="5"></textarea></div>
+        <button type="submit" class="btn btn-primary glow w-full"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+      </form>
+      <div class="contact-info reveal">
+        <div class="info glass"><i class="fa-solid fa-envelope"></i><div><span>Email</span><b>shagun@example.com</b></div></div>
+        <div class="info glass"><i class="fa-solid fa-phone"></i><div><span>Phone</span><b>+91 98765 43210</b></div></div>
+        <div class="info glass"><i class="fa-solid fa-location-dot"></i><div><span>Location</span><b>India</b></div></div>
+        <div class="socials lg">
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© 2026 Shagun Rajput. Crafted with <i class="fa-solid fa-heart" style="color:#EC4899"></i></p>
+    <div class="socials">
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
